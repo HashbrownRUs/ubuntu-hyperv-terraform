@@ -1,0 +1,9 @@
+switch_name = "External Switch"
+vm_root = "D:/Hyper-V/VMs"
+base_vhdx = "D:/Hyper-V/Templates/ubuntu-minimal.vhdx"
+oscdimg = "C:/Program Files (x86)/Windows Kits/10/Assessment and Deployment Kit/Deployment Tools/amd64/Oscdimg/oscdimg.exe"
+username = "aaron"
+ssh_public_key = "ssh-ed25519 REPLACE_WITH_YOUR_PUBLIC_KEY"
+vms = {
+  web-server = { cpu = 2, ram_mb = 2048, disk_gb = 20 }
+}
